@@ -1,0 +1,4 @@
+__pycache__/
+.venv/
+.gmr_cache/
+pose_landmarker_lite_v1.task

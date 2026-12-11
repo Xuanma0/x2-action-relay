@@ -1,0 +1,10 @@
+# Tested on Windows x64 / CPython 3.12. Install only on the camera computer.
+mediapipe==0.10.32
+opencv-contrib-python==4.11.0.86
+numpy==1.26.4
+scipy==1.16.3
+mujoco==3.9.0
+mink==1.2.0
+qpsolvers==4.13.0
+daqp==0.11.2
+rich==15.0.0
