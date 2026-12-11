@@ -1,4 +1,6 @@
-"""Single RGB camera -> MediaPipe -> ICRA 2026 GMR -> X2 Ultra passive-fist arms.
+"""Earlier arm-only prototype (MediaPipe/GMR), not the Fast SAM 3D Body paper.
+
+For the ECCV Fast SAM camera + SONIC X2 deployment path, see fastsam_x2_bridge.py.
 
 Camera PC needs requirements-camera.txt. The PC2 relay only needs the existing
 Python 3.10+ / AimDK ROS 2 environment and x2_relay.py. Non-live follow only
